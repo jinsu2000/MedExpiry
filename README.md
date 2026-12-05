@@ -10,7 +10,7 @@ An offline Android app that scans medicine packaging to track expiry dates — i
 
 | 首页 | 药品详情 |
 |:---:|:---:|
-| ![首页](docs/screenshot-home.png) | ![详情页](docs/screenshot-detail.png) |
+| ![首页](https://raw.githubusercontent.com/jinsu2000/MedExpiry/main/docs/screenshot-home.png) | ![详情页](https://raw.githubusercontent.com/jinsu2000/MedExpiry/main/docs/screenshot-detail.png) |
 
 ## 这个 App 解决什么
 
