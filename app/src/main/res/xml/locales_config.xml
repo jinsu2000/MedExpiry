@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  声明应用支持的语言。WCAG 3.1.1 要求页面/界面有明确语言：
+  系统语言是英文时，TalkBack 会知道界面文字是中文，从而用中文语音朗读。
+  目前界面只有中文，繁体与英文留待国际化批次（09 号清单 FN-06）。
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="zh-Hans" />
+    <locale android:name="zh-Hant" />
+    <locale android:name="en" />
+</locale-config>

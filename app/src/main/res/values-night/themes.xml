@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      夜间（系统深色模式）下的窗口主题：使用平台深色 NoActionBar，窗口背景改为深色，
+      避免深色界面启动时先闪一帧白色，也避免系统栏图标对比度不足。
+      界面配色仍由 Kotlin 侧的 MedExpiryTheme(darkColorScheme) 提供。
+    -->
+    <style name="Theme.MedExpiry" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

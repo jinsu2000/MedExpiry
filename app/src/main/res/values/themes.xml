@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Compose 版 material3 (androidx.compose.material3) 不再内置 Theme.Material3.* 应用级主题，
+      因此这里自定义一个继承平台 Theme.Material.Light.NoActionBar 的窗口主题。
+      真正的界面样式由 Kotlin 侧的 MedExpiryTheme (MaterialTheme) 提供。
+    -->
+    <style name="Theme.MedExpiry" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
