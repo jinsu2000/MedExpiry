@@ -8,7 +8,9 @@
 一个完全离线的 Android 应用：Kotlin + Jetpack Compose，minSdk 26（Android 8.0），targetSdk 34。
 An offline Android app that scans medicine packaging to track expiry dates — including the beyond-use date after opening.
 
-<img src="docs/screenshot-home.png" width="300" alt="首页" /> <img src="docs/screenshot-detail.png" width="300" alt="详情页" />
+| 首页 | 药品详情 |
+|:---:|:---:|
+| ![首页](docs/screenshot-home.png) | ![详情页](docs/screenshot-detail.png) |
 
 ## 这个 App 解决什么
 
