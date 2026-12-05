@@ -70,7 +70,7 @@ An offline Android app that scans medicine packaging to track expiry dates — i
 
 - **Releases**：打 `v*` tag 时工作流会自动构建并附上 APK 与 SHA-256。
 - **Actions**：每次 push 到 `main` 都有构建产物（Actions → 最新 run → Artifacts，zip 里有 `app-debug.apk`）。
-- 安装要求：Android 8.0 及以上；仅 `arm64-v8a` / `armeabi-v7a`（PaddleLite 没有 x86 库）。
+- 安装要求：Android 8.0 及以上；`arm64-v8a` / `armeabi-v7a`（PaddleOCR 引擎需要 64 位 ARM，32 位设备只能用 ML Kit）。
 - 构建产物是 **debug 签名**，仅供测试安装，不要用于正式分发。
 
 ## 构建
@@ -126,7 +126,7 @@ tools/                   药名词库构建与回归脚本（Python）
 
 - 只做**期限提醒**，不提供诊断、剂量或停药建议；有疑问请咨询药师或医生。
 - 真实药盒上药名识别仍不完美（实测有失败案例），靠词库核对 + 人工点选兜底。
-- 仅支持 ARM ABI；x86 模拟器装不上。
+- 仅支持 ARM：PaddleLite 没有 x86 库，32 位 ARM 设备上也只带 ML Kit，PaddleOCR 仅在 `arm64-v8a` 可用。
 - 仓库没有 release 签名配置，只产出 debug APK。
 
 ## 许可证
